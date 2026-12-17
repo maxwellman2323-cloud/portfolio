@@ -3,12 +3,12 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: single
-title: "Home"
+title: "Max Wellman"
 author_profile: true
 ---
 
-Hi, I'm Max Wellman
-I'm a senior at Truman state university with majors in data science and mathematics. I am currently looking for entry level roles in data analysis.
+
+I'm a senior at Truman state university double majoring in data science and mathematics. I am currently looking for entry level roles in data analysis.
 You can see examples of my past projects in the [projects](projects.md) tab.
 
-You can contact me at maxwellman2323@gmail.com
+[View my resume](assets/resume.pdf) · [Email me](mailto:maxwellman2323@gmail.com)
