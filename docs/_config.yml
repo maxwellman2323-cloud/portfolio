@@ -29,7 +29,7 @@ url: "https://maxwellman2323-cloud.github.io" # the base hostname & protocol for
 #twitter_username: jekyllrb
 github_username:  maxwellman2323-cloud
 author:
-  name: "Max Wellman"
+  #name: "Max Wellman"
   avatar: "/assets/Professional_photo.jpg"
   bio: "Data Science and Mathematics major looking for oportunities in ML, analytics, and visualization."
 
