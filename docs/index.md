@@ -8,7 +8,7 @@ author_profile: true
 ---
 
 
-I'm a senior at Truman state university double majoring in data science and mathematics. I am currently looking for entry level roles in data analysis.
+I'm a senior at Truman state university double majoring in data science and mathematics. I am currently looking for entry level roles in data analysis and visualization.
 You can see examples of my past projects in the [projects](projects.md) tab.
 
 [View my resume](assets/Max_Wellman_Resume.pdf) · [Email me](mailto:maxwellman2323@gmail.com)
