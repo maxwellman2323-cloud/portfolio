@@ -3,7 +3,7 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: single
-title: "Max Wellman"
+title: "About Me"
 author_profile: true
 ---
 
